@@ -1,0 +1,6 @@
+{
+  "name": "Lima Transportes - Fretes e Mudanças",
+  "description": "Serviço de fretes, carretos e mudanças residenciais ou comerciais saindo de Santa Bárbara d'Oeste e Americana para todo o estado de São Paulo e litoral paulista. Faça seu orçamento rápido via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
