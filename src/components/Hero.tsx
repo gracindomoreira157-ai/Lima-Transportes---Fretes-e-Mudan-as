@@ -140,14 +140,14 @@ export default function Hero({ onSimulateClick, onWhatsappClick }: HeroProps) {
             <div className="w-full max-w-md lg:max-w-none bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-2xl shadow-slate-900/10 hover:shadow-slate-900/15 p-4 transition-all duration-500 group">
               <div className="relative overflow-hidden rounded-2xl aspect-[4/3] bg-white flex items-center justify-center">
                 <img
-                  src="https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/305189638_503102415150731_1973718507166603056_n.png?_nc_cat=109&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=wTHpTlbHrXEQ7kNvwGxf8aT&_nc_oc=AdpRMJF9AqCR1HPVtIn2tSaqo8nAEU7uJDUVx7JVsYU5oM6J_nlwkB0IO8WLVJiTOy4&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_gid=DsjeJYVPdqne8X7JA2NzXg&_nc_ss=7b2a8&oh=00_Af8CNmLzoPddrtJQ44fLfs4_kc3tH4ISgl1BKVYLiKbgtA&oe=6A2377A6"
+                  src="https://limafretes.com.br/frota.png"
                   alt="Caminhão de Mudanças Profissional da Lima Transportes"
                   className="w-full h-full object-contain group-hover:scale-102 transition-transform duration-700"
                   referrerPolicy="no-referrer"
                 />
-                
+                 
                 {/* Visual badge top left */}
-                <div className="absolute top-4 left-4 bg-emerald-650/95 backdrop-blur-md text-slate-950 px-3.5 py-1.5 rounded-full border border-emerald-500/30 shadow-lg flex items-center gap-1.5 font-sans text-xs font-bold bg-white">
+                <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md text-slate-950 px-3.5 py-1.5 rounded-full border border-emerald-500/30 shadow-lg flex items-center gap-1.5 font-sans text-xs font-bold">
                   <Shield className="h-4.5 w-4.5 text-emerald-600" />
                   Cúpula de Carga Protegida
                 </div>

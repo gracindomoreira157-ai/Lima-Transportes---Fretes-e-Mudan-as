@@ -98,7 +98,7 @@ export default function FleetShowcase({ onWhatsappClick }: FleetShowcaseProps) {
                     <h3 className="font-display font-extrabold text-xl text-slate-900">
                       {vehicle.name}
                     </h3>
-                    <span className="font-sans text-xs font-medium text-slate-500">
+                    <span className="font-sans text-xs font-medium text-slate-505">
                       {vehicle.category}
                     </span>
                   </div>
@@ -158,7 +158,7 @@ export default function FleetShowcase({ onWhatsappClick }: FleetShowcaseProps) {
               Agilidade no Agendamento e Saída Direta de Santa Bárbara
             </h4>
             <p className="font-sans text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">
-              Com nossa frota baseada estrategicamente em <b>Santa Bárbara d&apos;Oeste</b> e <b>Americana</b>, realizamos mudanças de grande porte e fretes rápidos com saídas diretas para <b>todo o estado de São Paulo</b>, incluindo o <b>litoral paulista</b>, interior e capital com agilidade exemplar.
+              Com nossa frota baseada estrategicamente em <b>Santa Bárbara d&apos;Oeste</b> and <b>Americana</b>, realizamos mudanças de grande porte e fretes rápidos com saídas diretas para <b>todo o estado de São Paulo</b>, incluindo o <b>litoral paulista</b>, interior e capital com agilidade exemplar.
             </p>
           </div>
 

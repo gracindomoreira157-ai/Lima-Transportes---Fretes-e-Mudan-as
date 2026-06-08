@@ -113,7 +113,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center gap-2 hover:text-emerald-400 transition-colors"
-              >
+               >
                 <Phone className="h-4 w-4 text-emerald-500" />
                 <span>WhatsApp: (19) 98925-8554</span>
               </a>

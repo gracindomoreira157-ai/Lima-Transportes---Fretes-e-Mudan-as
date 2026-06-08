@@ -32,7 +32,7 @@ export default function SeoGuide() {
         
         {/* Title / Description */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-1.5 bg-emerald-100/80 text-emerald-905 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
+          <div className="inline-flex items-center gap-1.5 bg-emerald-100/80 text-emerald-950 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
             <Search className="h-3.5 w-3.5" />
             SEO &amp; Central de Dicas de Mudança
           </div>
