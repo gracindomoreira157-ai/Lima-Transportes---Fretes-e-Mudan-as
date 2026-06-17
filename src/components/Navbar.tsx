@@ -7,10 +7,12 @@ import React, { useState, useEffect } from 'react';
 import { Phone, Menu, X, Truck } from 'lucide-react';
 
 interface NavbarProps {
+  currentRoute: string;
+  onNavigate: (route: string) => void;
   onQuoteClick: () => void;
 }
 
-export default function Navbar({ onQuoteClick }: NavbarProps) {
+export default function Navbar({ currentRoute, onNavigate, onQuoteClick }: NavbarProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -26,28 +28,16 @@ export default function Navbar({ onQuoteClick }: NavbarProps) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const scrollToSection = (id: string) => {
+  const handleNavClick = (route: string) => {
     setIsOpen(false);
-    const element = document.getElementById(id);
-    if (element) {
-      const offset = 80; // height of sticky navbar
-      const bodyRect = document.body.getBoundingClientRect().top;
-      const elementRect = element.getBoundingClientRect().top;
-      const elementPosition = elementRect - bodyRect;
-      const offsetPosition = elementPosition - offset;
-
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: 'smooth'
-      });
-    }
+    onNavigate(route);
   };
 
   return (
     <header
       id="main-nav"
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
+        isScrolled || currentRoute !== 'home' || isOpen
           ? 'bg-white/95 backdrop-blur-md shadow-md py-3 border-b border-slate-100'
           : 'bg-transparent py-5'
       }`}
@@ -56,7 +46,7 @@ export default function Navbar({ onQuoteClick }: NavbarProps) {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div 
-            onClick={() => scrollToSection('hero')} 
+            onClick={() => handleNavClick('home')} 
             className="flex items-center gap-3 cursor-pointer group"
             id="logo-brand"
           >
@@ -77,24 +67,46 @@ export default function Navbar({ onQuoteClick }: NavbarProps) {
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-7" id="desktop-nav">
+          <nav className="hidden md:flex items-center gap-6" id="desktop-nav">
             <button
-              onClick={() => scrollToSection('services')}
-              className="font-sans font-medium text-sm text-slate-600 hover:text-emerald-600 transition-colors cursor-pointer"
+              onClick={() => handleNavClick('home')}
+              className={`font-sans font-bold text-xs sm:text-sm transition-colors cursor-pointer ${
+                currentRoute === 'home' ? 'text-emerald-600' : 'text-slate-650 hover:text-emerald-600'
+              }`}
+            >
+              Início
+            </button>
+            <button
+              onClick={() => handleNavClick('servicos')}
+              className={`font-sans font-bold text-xs sm:text-sm transition-colors cursor-pointer ${
+                currentRoute === 'servicos' ? 'text-emerald-600' : 'text-slate-650 hover:text-emerald-600'
+              }`}
             >
               Serviços
             </button>
             <button
-              onClick={() => scrollToSection('fleet')}
-              className="font-sans font-medium text-sm text-slate-600 hover:text-emerald-600 transition-colors cursor-pointer"
+              onClick={() => handleNavClick('frota')}
+              className={`font-sans font-bold text-xs sm:text-sm transition-colors cursor-pointer ${
+                currentRoute === 'frota' ? 'text-emerald-600' : 'text-slate-650 hover:text-emerald-600'
+              }`}
             >
               Nossa Frota
             </button>
             <button
-              onClick={() => scrollToSection('testimonials')}
-              className="font-sans font-medium text-sm text-slate-600 hover:text-emerald-600 transition-colors cursor-pointer"
+              onClick={() => handleNavClick('pagamento')}
+              className={`font-sans font-bold text-xs sm:text-sm transition-colors cursor-pointer flex items-center gap-1 ${
+                currentRoute === 'pagamento' ? 'text-emerald-600' : 'text-slate-650 hover:text-emerald-600'
+              }`}
             >
-              Avaliações
+              🔒 Parcelamento 6x
+            </button>
+            <button
+              onClick={() => handleNavClick('contato')}
+              className={`font-sans font-bold text-xs sm:text-sm transition-colors cursor-pointer ${
+                currentRoute === 'contato' ? 'text-emerald-600' : 'text-slate-650 hover:text-emerald-600'
+              }`}
+            >
+              Contato &amp; Orçamento
             </button>
           </nav>
 
@@ -133,25 +145,37 @@ export default function Navbar({ onQuoteClick }: NavbarProps) {
 
       {/* Mobile Drawer */}
       {isOpen && (
-        <div className="md:hidden fixed inset-0 z-40 bg-white pt-20" id="mobile-drawer">
-          <div className="px-6 py-4 flex flex-col gap-6">
+        <div className="md:hidden absolute top-full left-0 right-0 z-40 bg-white border-b border-slate-200 shadow-2xl max-h-[85vh] overflow-y-auto" id="mobile-drawer">
+          <div className="px-6 py-6 flex flex-col gap-5">
             <button
-              onClick={() => scrollToSection('services')}
+              onClick={() => handleNavClick('home')}
+              className="text-left font-display font-semibold text-lg text-slate-800 hover:text-emerald-600 py-2 border-b border-slate-100 cursor-pointer"
+            >
+              Início
+            </button>
+            <button
+              onClick={() => handleNavClick('servicos')}
               className="text-left font-display font-semibold text-lg text-slate-800 hover:text-emerald-600 py-2 border-b border-slate-100 cursor-pointer"
             >
               Serviços de Mudança
             </button>
             <button
-              onClick={() => scrollToSection('fleet')}
+              onClick={() => handleNavClick('frota')}
               className="text-left font-display font-semibold text-lg text-slate-800 hover:text-emerald-600 py-2 border-b border-slate-100 cursor-pointer"
             >
               Nossa Frota
             </button>
             <button
-              onClick={() => scrollToSection('testimonials')}
+              onClick={() => handleNavClick('pagamento')}
+              className="text-left font-display font-semibold text-lg text-slate-800 hover:text-emerald-600 py-2 border-b border-slate-100 cursor-pointer flex items-center gap-1.5"
+            >
+              💳 Preços &amp; Parcelamento 6x
+            </button>
+            <button
+              onClick={() => handleNavClick('contato')}
               className="text-left font-display font-semibold text-lg text-slate-800 hover:text-emerald-600 py-2 border-b border-slate-100 cursor-pointer"
             >
-              Depoimentos de Clientes
+              Contato &amp; Orçamento
             </button>
 
             <div className="flex flex-col gap-3 mt-4">

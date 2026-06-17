@@ -6,23 +6,15 @@
 import React from 'react';
 import { Truck, Phone, MapPin, Mail, Clock, Shield } from 'lucide-react';
 
-export default function Footer() {
+interface FooterProps {
+  onNavigate: (route: string) => void;
+}
+
+export default function Footer({ onNavigate }: FooterProps) {
   const currentYear = new Date().getFullYear();
 
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      const offset = 80;
-      const bodyRect = document.body.getBoundingClientRect().top;
-      const elementRect = element.getBoundingClientRect().top;
-      const elementPosition = elementRect - bodyRect;
-      const offsetPosition = elementPosition - offset;
-
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: 'smooth'
-      });
-    }
+  const handleLinkClick = (route: string) => {
+    onNavigate(route);
   };
 
   return (
@@ -34,7 +26,7 @@ export default function Footer() {
           
           {/* Col 1: Brand details */}
           <div className="flex flex-col gap-4">
-            <div className="flex items-center gap-3 cursor-pointer" onClick={() => scrollToSection('hero')}>
+            <div className="flex items-center gap-3 cursor-pointer" onClick={() => handleLinkClick('home')}>
               <div className="bg-emerald-600 text-white p-2 rounded-xl">
                 <Truck className="h-5.5 w-5.5" />
               </div>
@@ -60,22 +52,28 @@ export default function Footer() {
             </h4>
             <div className="flex flex-col gap-2.5 font-sans text-xs">
               <button
-                onClick={() => scrollToSection('services')}
+                onClick={() => handleLinkClick('servicos')}
                 className="text-left text-slate-400 hover:text-emerald-400 transition-colors cursor-pointer"
               >
                 Categorias de Serviços
               </button>
               <button
-                onClick={() => scrollToSection('fleet')}
+                onClick={() => handleLinkClick('frota')}
                 className="text-left text-slate-400 hover:text-emerald-400 transition-colors cursor-pointer"
               >
                 Nossa Frota de Veículos
               </button>
               <button
-                onClick={() => scrollToSection('testimonials')}
+                onClick={() => handleLinkClick('pagamento')}
                 className="text-left text-slate-400 hover:text-emerald-400 transition-colors cursor-pointer"
               >
-                Opinião dos Clientes (5 Estrelas)
+                Preços e Parcelamento em 6x
+              </button>
+              <button
+                onClick={() => handleLinkClick('contato')}
+                className="text-left text-slate-400 hover:text-emerald-400 transition-colors cursor-pointer"
+              >
+                Contato &amp; Orçamento
               </button>
             </div>
           </div>
