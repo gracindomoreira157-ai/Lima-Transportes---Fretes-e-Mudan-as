@@ -67,7 +67,7 @@ export default function Footer({ onNavigate }: FooterProps) {
                 onClick={() => handleLinkClick('pagamento')}
                 className="text-left text-slate-400 hover:text-emerald-400 transition-colors cursor-pointer"
               >
-                Preços e Parcelamento em 6x
+                Formas de Pagamento
               </button>
               <button
                 onClick={() => handleLinkClick('contato')}

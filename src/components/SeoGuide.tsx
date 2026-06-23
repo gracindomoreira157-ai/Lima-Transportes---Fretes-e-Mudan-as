@@ -12,18 +12,18 @@ export default function SeoGuide() {
 
   // Popular keywords list requested by user
   const popularKeywords = [
+    { term: 'fretes urgentes santa barbara do oeste', count: 'alto volume' },
+    { term: 'coletas urgentes americana sp', count: 'alta busca' },
+    { term: 'transportes rapidos santa barbara do oeste', count: 'mais buscado' },
     { term: 'mudancas em santa barbara d\'oeste', count: 'alto volume' },
-    { term: 'carreto barato sbo', count: 'alta busca' },
-    { term: 'fretes e mudancas sbo', count: 'mais buscado' },
     { term: 'empresa de mudanca americana sp', count: 'alto volume' },
-    { term: 'mudança para todo estado de sp', count: 'alto volume' },
-    { term: 'fretes de sbo para o litoral', count: 'alta busca' },
-    { term: 'caminhao de frete santa barbara', count: 'alta busca' },
-    { term: 'transporte de moveis americana', count: 'alto volume' },
-    { term: 'carreto sbo para sao paulo capital', count: 'busca crescente' },
-    { term: 'frete com ajudante sbo', count: 'busca crescente' },
-    { term: 'mudancas intermunicipais sp', count: 'alta busca' },
-    { term: 'carretos e fretes litoral paulista', count: 'mais buscado' }
+    { term: 'entregas para empresas estado de sao paulo', count: 'busca crescente' },
+    { term: 'coletas para empresas sp', count: 'busca crescente' },
+    { term: 'carreto sbo americana', count: 'mais buscado' },
+    { term: 'frete urgente americana sp', count: 'alta busca' },
+    { term: 'coleta urgente santa barbara do oeste', count: 'alta busca' },
+    { term: 'mudanças residenciais e comerciais sbo', count: 'alto volume' },
+    { term: 'servico de transporte rapido paulista', count: 'busca crescente' }
   ];
 
   return (

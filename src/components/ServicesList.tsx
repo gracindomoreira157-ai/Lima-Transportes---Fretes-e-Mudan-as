@@ -4,7 +4,7 @@
  */
 
 import React from 'react';
-import { Home, Building, Package, Shield, Clock, HelpCircle, Truck, MapPin } from 'lucide-react';
+import { Home, Building, Package, Shield, Clock, HelpCircle, Truck, MapPin, Briefcase } from 'lucide-react';
 
 export default function ServicesList() {
   const serviceCards = [
@@ -12,29 +12,36 @@ export default function ServicesList() {
       id: 1,
       icon: <Home className="h-6 w-6" />,
       title: 'Mudanças Residenciais',
-      description: 'Cuidado em todos os detalhes da sua mudança de casa, sobrado ou apartamento. Carregamos seus pertences, roupas e louças com total segurança e respeito.',
-      highlight: 'Acomodação com mantas premium'
+      description: 'Cuidado extremo em todos os detalhes da sua mudança em Americana e Santa Bárbara d\'Oeste. Transportamos seus móveis, roupas e pertences com total segurança e respeito.',
+      highlight: 'Mantas protetoras e cuidado premium'
     },
     {
       id: 2,
       icon: <Building className="h-6 w-6" />,
       title: 'Mudanças Comerciais',
-      description: 'Translados rápidos de salas comerciais, consultórios e escritórios. Agilidade máxima para que sua empresa não pare de funcionar durante a mudança corporativa.',
-      highlight: 'Etiquetagem de caixas e faturamento'
+      description: 'Translados rápidos de salas comerciais, consultórios e escritórios na região. Agilidade máxima para que seu negócio não pare de faturar durante a mudança corporativa.',
+      highlight: 'Etiquetagem e agendamento flexível'
     },
     {
       id: 3,
       icon: <Truck className="h-6 w-6" />,
-      title: 'Carretos e Coletas Rápidas',
-      description: 'Precisa levar apenas uma geladeira, guarda-roupas, cama ou mesa? Fazemos pequenos transportes e carretos rápidos na cidade com excelente custo-benefício.',
-      highlight: 'Preço enxuto com partida imediata'
+      title: 'Fretes e Coletas Urgentes',
+      description: 'Precisa enviar ou coletar mercadorias com urgência? Fazemos fretes rápidos e carretos imediatos de eletrodomésticos, móveis ou volumes em Americana e SBO.',
+      highlight: 'Saída imediata e agilidade total'
     },
     {
       id: 4,
+      icon: <Briefcase className="h-6 w-6" />,
+      title: 'Demandas para Empresas',
+      description: 'Atendemos coletas, entregas expressas, distribuição e logística corporativa rápida para empresas em todo o Estado de São Paulo, com emissão de nota fiscal PJ.',
+      highlight: 'Entregas e coletas em todo o Estado'
+    },
+    {
+      id: 5,
       icon: <Package className="h-6 w-6" />,
-      title: 'Embalagem e Organização',
-      description: 'Oferecemos serviço de proteção opcional dos móveis com plástico bolha grosso de alta resistência, mantas de algodão e fita profissional para evitar perdas.',
-      highlight: 'Tudo pronto para o transporte seguro'
+      title: 'Embalagem e Proteção',
+      description: 'Oferecemos serviço completo de proteção com plástico bolha de alta resistência, mantas de algodão e fitas profissionais para transporte super seguro.',
+      highlight: 'Móveis 100% protegidos e embalados'
     }
   ];
 
@@ -58,7 +65,7 @@ export default function ServicesList() {
         </div>
 
         {/* Cards list */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" id="services-grid">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6" id="services-grid">
           {serviceCards.map((srv) => (
             <div
               key={srv.id}

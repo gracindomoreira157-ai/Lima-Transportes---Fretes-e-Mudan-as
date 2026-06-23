@@ -98,7 +98,7 @@ export default function Navbar({ currentRoute, onNavigate, onQuoteClick }: Navba
                 currentRoute === 'pagamento' ? 'text-emerald-600' : 'text-slate-650 hover:text-emerald-600'
               }`}
             >
-              🔒 Parcelamento 6x
+              💵 Pagamento
             </button>
             <button
               onClick={() => handleNavClick('contato')}
@@ -169,7 +169,7 @@ export default function Navbar({ currentRoute, onNavigate, onQuoteClick }: Navba
               onClick={() => handleNavClick('pagamento')}
               className="text-left font-display font-semibold text-lg text-slate-800 hover:text-emerald-600 py-2 border-b border-slate-100 cursor-pointer flex items-center gap-1.5"
             >
-              💳 Preços &amp; Parcelamento 6x
+              💵 Formas de Pagamento
             </button>
             <button
               onClick={() => handleNavClick('contato')}

@@ -44,12 +44,12 @@ export default function Hero({ onSimulateClick, onWhatsappClick }: HeroProps) {
 
             {/* Title / Heading */}
             <h1 className="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-slate-900 tracking-tight leading-[1.08] text-balance">
-              Fretes e Mudanças com <span className="text-emerald-600 relative inline-block">segurança extrema</span> e preço justo
+              Fretes, Mudanças e <span className="text-emerald-600 relative inline-block">Coletas Urgentes</span> com total agilidade
             </h1>
 
             {/* Sub-heading optimized for SEO */}
             <p className="font-sans text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
-              A <b className="text-slate-800">Lima Transportes</b> é líder em transporte local, regional e intermunicipal. Atendemos com máxima segurança, prontidão e cuidado, com saídas de <span className="font-semibold text-slate-800">Santa Bárbara d'Oeste e Americana para todo o estado de São Paulo, incluindo a Capital, Interior e Litoral</span>.
+              A <b className="text-slate-800">Lima Transportes</b> é líder em transportes rápidos de cargas e mudanças. Atendemos com máxima pontualidade demandas de **empresas e particulares**, realizando entregas e coletas urgentes de **Santa Bárbara d'Oeste e Americana para todo o estado de São Paulo**.
             </p>
 
             {/* Short bullet benefits */}
@@ -57,25 +57,25 @@ export default function Hero({ onSimulateClick, onWhatsappClick }: HeroProps) {
               <div className="flex items-start gap-2.5">
                 <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
                 <span className="font-sans text-sm font-medium text-slate-700">
-                  Mantas acolchoadas e amarras inclusas
+                  Fretes urgentes e coletas em Americana e SBO
                 </span>
               </div>
               <div className="flex items-start gap-2.5">
                 <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
                 <span className="font-sans text-sm font-medium text-slate-700">
-                  Frota de HR, Fiorino e Motocicleta própria
+                  Atendimento para empresas em todo o Estado de SP
                 </span>
               </div>
               <div className="flex items-start gap-2.5">
                 <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
                 <span className="font-sans text-sm font-medium text-slate-700">
-                  Ajudantes especializados disponíveis
+                  Caminhão baú, HR e utilitários de prontidão
                 </span>
               </div>
               <div className="flex items-start gap-2.5">
                 <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
                 <span className="font-sans text-sm font-medium text-slate-700">
-                  Faturamento de mudanças comerciais
+                  Zelo extremo e emissão de Nota Fiscal PJ
                 </span>
               </div>
             </div>

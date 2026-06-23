@@ -44,11 +44,11 @@ export const SERVICE_OPTIONS: ServiceOption[] = [
   },
   {
     id: 'transporte_geral',
-    title: 'Transporte de Cargas e Mercadorias',
-    description: 'Coleta e entrega rápida de cargas fracionadas, mercadorias comerciais ou insumos regionais.',
+    title: 'Entregas, Coletas e Logística Corporativa (PJ)',
+    description: 'Atendemos demandas de empresas para coletas e entregas urgentes de cargas em geral em todo o estado de São Paulo, com agilidade e total conformidade.',
     basePrice: 200,
     iconName: 'Box',
-    loadType: 'Furgão ou Caminhão Baú'
+    loadType: 'Utilitários e Caminhões Baú'
   }
 ];
 
@@ -196,5 +196,30 @@ Por serem bairros residenciais populosos e com forte comércio ativo, a circula�
 Se você mora em condomínios de Santa Bárbara d'Oeste (como os condomínios residenciais do Mollon ou São Francisco) que não possuem elevador, avise previamente:
 1. **Andar do Imóvel**: Informe se o transporte envolverá escadas sinuosas.
 2. **Ajudantes Extras**: Planeje contratar ao menos 2 ajudantes para aliviar o peso e garantir que as peças passem pelos lances de escada sem colidir contra o reboco das paredes.`
+  },
+  {
+    id: 'art3',
+    title: 'Fretes e Coletas Urgentes para Empresas em Americana e Santa Bárbara d\'Oeste com Destino a Todo o Estado de SP',
+    slug: 'fretes-coletas-urgentes-empresas-sbo-americana-sp',
+    excerpt: 'Sua empresa precisa de transportes rápidos, fretes urgentes ou coletas corporativas em Americana e Santa Bárbara d\'Oeste? Atendemos indústrias e comércios com coletas imediatas e distribuição em todo o estado de São Paulo.',
+    keywords: [
+      'fretes urgentes americana',
+      'coletas urgentes santa barbara do oeste',
+      'transportes rapidos sao paulo',
+      'entregas corporativas sp',
+      'coletas para empresas',
+      'frete rápido americana',
+      'coleta urgente sbo'
+    ],
+    content: `No dinâmico mercado industrial e comercial de **Americana** e **Santa Bárbara d'Oeste**, a agilidade na logística é um diferencial competitivo essencial. Seja para o envio urgente de matérias-primas, peças, malotes ou mercadorias prontas para distribuição, contar com um serviço confiável de **fretes urgentes** e **coletas urgentes** é o que mantém sua empresa rodando sem interrupções.
+
+### Atendimento Especializado para Empresas (B2B)
+A Lima Transportes é especialista em atender demandas corporativas sob medida. Realizamos **coletas e entregas rápidas** para indústrias têxteis, metalúrgicas, comércios varejistas e e-commerce de toda a região metropolitana. Nossa frota está de prontidão para coletas imediatas com destino a **qualquer cidade de todo o estado de São Paulo**, unindo rapidez, profissionalismo e emissão regular de Nota Fiscal eletrônica (NF-e).
+
+### Fretes e Coletas Urgentes: Por que nos Escolher?
+* **Pontualidade Absoluta**: Respeitamos janelas de carregamento e prazos críticos de recebimento de cargas industriais.
+* **Saída Imediata**: Acionamento expresso de veículos adequados para entregas de cargas fracionadas ou dedicadas em tempo recorde.
+* **Cobertura Estadual Integral**: Coletamos em Americana, SBO e cidades vizinhas com entrega direta em qualquer ponto do Estado de SP (incluindo capital, interior e litoral paulista).
+* **Transportes Rápidos e Seguros**: Equipe treinada e preparada para o manuseio de caixas, paletes, insumos e equipamentos industriais pesados com total zelo.`
   }
 ];

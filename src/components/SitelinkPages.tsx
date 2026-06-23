@@ -48,26 +48,26 @@ export function ServicesPage({ onQuoteClick }: ServicesPageProps) {
           </p>
         </div>
 
-        {/* High-Intent Installment Alert Badge */}
+        {/* High-Intent Discount Alert Badge */}
         <div className="bg-gradient-to-r from-emerald-600 to-teal-700 text-white p-4.5 rounded-3xl shadow-xl flex flex-col md:flex-row items-center justify-between gap-4 mb-10 border border-emerald-500/20 max-w-4xl mx-auto">
           <div className="flex items-center gap-3.5">
             <div className="bg-white/10 p-2.5 rounded-2xl shrink-0">
-              <CreditCard className="h-6 w-6 stroke-[2.2] text-emerald-100" />
+              <Sparkles className="h-6 w-6 stroke-[2.2] text-emerald-100 animate-pulse" />
             </div>
             <div>
               <p className="font-display font-extrabold text-sm sm:text-base">
-                Precisa parcelar sua mudança?
+                Quer economizar na sua mudança?
               </p>
               <p className="font-sans text-xs text-emerald-100 mt-0.5">
-                Aceitamos cartões de crédito e parcelamos em até <b>6x SEM JUROS</b> com a menor taxa do mercado regional.
+                Garanta <b>desconto exclusivo</b> para pagamentos à vista via PIX ou dinheiro direto no local.
               </p>
             </div>
           </div>
           <button
-            onClick={() => handleSitelinkWhatsapp('Mudança Parcelada', 'Olá, gostaria de fazer um orçamento de mudança residencial e saber mais sobre o parcelamento sem juros no cartão de crédito!')}
+            onClick={() => handleSitelinkWhatsapp('Mudança com Desconto', 'Olá, gostaria de fazer um orçamento de mudança residencial e garantir meu desconto para pagamento à vista!')}
             className="w-full md:w-auto bg-white text-emerald-950 hover:bg-slate-50 font-sans font-bold text-xs py-2.5 px-5 rounded-xl transition-all cursor-pointer shadow-sm shrink-0 uppercase tracking-wider"
           >
-            Fazer Simulação
+            Solicitar Desconto
           </button>
         </div>
 
@@ -195,32 +195,32 @@ export function FleetPage() {
     {
       id: 'fiorino',
       name: 'Fiorino Furgão',
-      desc: 'Ideal para mercadorias compactas, eletrodomésticos isolados, pequenas compras ou carretos rápidos.',
+      desc: 'Ideal para mercadorias compactas, eletrodomésticos, e-commerce, coletas para empresas ou carretos e transportes rápidos.',
       volume: '3.2 m³',
       capacity: 'Até 650 kg',
       dimensions: '1.60m (C) x 1.20m (L) x 1.10m (A)',
       items: ['Geladeira ou Fogão + Maquina de Lavar', 'Até 12 caixas organizadoras de papelão', 'Malas de viagem e pequenas cômodas avulsas'],
-      urgency: 'Excelente agilidade urbana para entregas em bairros de Americana e Santa Bárbara'
+      urgency: 'Excelente agilidade urbana para entregas e coletas urgentes de cargas em bairros de Americana e Santa Bárbara d\'Oeste.'
     },
     {
       id: 'hr_truck',
       name: 'Caminhonete HR Baú',
-      desc: 'Veículo médio perfeito para mudanças de salas, quitinetes de estudantes ou escritórios menores sem complicação de restrição oficial de caminhões grandes.',
+      desc: 'Veículo médio perfeito para mudanças de salas, escritórios e coletas corporativas com rapidez e agilidade intermunicipal em todo o estado de SP.',
       volume: '8.5 m³',
       capacity: 'Até 1.500 kg',
       dimensions: '2.90m (C) x 1.80m (L) x 1.90m (A)',
       items: ['Estante média + Sofa de 3 lugares', 'Cama box casal + Guarda-roupa 4 portas desmontado', 'Até 25 caixas grandes ou malas fechadas'],
-      urgency: 'Autorizada a circular livremente e estacionar de forma fácil na área central'
+      urgency: 'Autorizada a circular e fazer coletas urgentes rápidas para empresas em Americana e SBO.'
     },
     {
       id: 'caminhao_bau',
       name: 'Caminhão Baú de Mudanças Grande',
-      desc: 'O rei das mudanças completas de casas, sobrados ou complexos empresariais. Amplo espaço vertical com fixadores e revestido com feltro protetor.',
+      desc: 'O rei das mudanças completas de casas, sobrados ou complexos empresariais. Amplo espaço vertical com saídas para todo o estado de São Paulo.',
       volume: '24 m³ a 36 m³',
       capacity: 'Até 4.000 kg',
       dimensions: '5.50m (C) x 2.20m (L) x 2.40m (A)',
       items: ['Mobiliário completo de casa com 3 quartos', 'Todos os eletrodomésticos + caixas organizadoras', 'Jogos de poltronas, mesas de jantar, espelhos grandes'],
-      urgency: 'Ideal para mudanças intermunicipais ou interestaduais seguras com ajudantes extras'
+      urgency: 'Ideal para mudanças intermunicipais ou interestaduais seguras e transportes corporativos de grande porte.'
     }
   ];
 
@@ -338,69 +338,67 @@ export function PaymentPage() {
         {/* Page Header */}
         <div className="text-center max-w-3xl mx-auto mb-10">
           <span className="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-3 shadow-sm border border-emerald-200">
-            <CreditCard className="h-3.5 w-3.5 text-emerald-600" />
-            Condições de Pagamento Facilitadas
+            💵 Formas de Pagamento Claras
           </span>
           <h1 className="font-display font-black text-3xl sm:text-5xl text-slate-900 tracking-tight leading-tight">
-            Pagamento em até <span className="text-emerald-600">6x Sem Juros</span>
+            Nossas Opções de <span className="text-emerald-600">Pagamento</span>
           </h1>
           <p className="font-sans text-sm sm:text-base text-slate-550 mt-3 max-w-xl mx-auto">
-            Sem burocracia e com total transparência. Aceitamos cartões de crédito de todas as bandeiras para faturar seu carreto regional.
+            Sem burocracia, com total transparência e segurança. Oferecemos condições simplificadas para o acerto do seu frete ou mudança regional.
           </p>
         </div>
 
-        {/* Master Visual Credit Card and Terms Block */}
+        {/* Master Visual Terms Block */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto mb-12 items-stretch">
           
-          {/* Card Left: Installments Terms Detail Card */}
+          {/* Card Left: Terms Detail Card */}
           <div className="bg-gradient-to-br from-emerald-950 to-emerald-850 text-white rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-xl border border-emerald-700/20 relative overflow-hidden">
             
-            {/* Visual Credit Card Accent Backdrop */}
+            {/* Visual Accent Backdrop */}
             <div className="absolute -right-20 -bottom-20 w-64 h-64 bg-emerald-600/10 rounded-full blur-3xl pointer-events-none" />
             
             <div>
               <div className="flex items-center gap-2 bg-emerald-700/35 border border-emerald-500/25 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest self-start w-fit mb-6">
                 <Star className="h-3.5 w-3.5 text-amber-400 fill-amber-400" />
-                Facilidade Premium
+                Facilidade &amp; Segurança
               </div>
 
               <h2 className="font-display font-black text-2xl sm:text-3xl text-white tracking-tight leading-none mb-4">
-                6x Sem Juros
+                Como pagar seu frete
               </h2>
               <p className="font-sans text-xs text-emerald-150 leading-relaxed mb-6">
-                Mudança é um momento de muitos custos planejados ou imprevistos. Para que você mude sem apertar o bolso, a <b>Lima Transportes</b> parcela qualquer serviço no cartão em até 6 parcelas idênticas e totalmente sem nenhum acréscimo.
+                Para oferecer o menor preço final possível e sem taxas administrativas, nós priorizamos métodos diretos e sem intermediários. Toda a negociação do orçamento é transparente.
               </p>
 
               {/* Payment Methods Bullet */}
               <ul className="flex flex-col gap-3">
                 <li className="flex items-start gap-2.5 text-xs text-emerald-100">
                   <CheckCircle2 className="h-4.5 w-4.5 text-emerald-400 shrink-0 mt-0.5" />
-                  <span><b>Maquininha no local:</b> Pague no fim do frete.</span>
+                  <span><b>Pagamento via PIX:</b> Transferência instantânea e segura direto para nossa conta empresarial.</span>
                 </li>
                 <li className="flex items-start gap-2.5 text-xs text-emerald-100">
                   <CheckCircle2 className="h-4.5 w-4.5 text-emerald-400 shrink-0 mt-0.5" />
-                  <span><b>Link seguro:</b> Parcele à distância pelo WhatsApp.</span>
+                  <span><b>Dinheiro no local:</b> Acerto de forma simples e rápida diretamente com o motorista ao concluir o descarregamento.</span>
                 </li>
                 <li className="flex items-start gap-2.5 text-xs text-emerald-100">
                   <CheckCircle2 className="h-4.5 w-4.5 text-emerald-400 shrink-0 mt-0.5" />
-                  <span><b>5% de Desconto extra:</b> No pagamento via PIX ou dinheiro.</span>
+                  <span><b>Faturamento PJ (Empresas):</b> Condições diferenciadas com boleto bancário para transporte corporativo.</span>
                 </li>
                 <li className="flex items-start gap-2.5 text-xs text-emerald-100">
                   <CheckCircle2 className="h-4.5 w-4.5 text-emerald-400 shrink-0 mt-0.5" />
-                  <span><b>Faturamento PJ:</b> Mudança comercial via boleto sob consulta.</span>
+                  <span><b>Nota Fiscal inclusa:</b> Emitimos nota fiscal eletrônica de serviço para todos os atendimentos corporativos e residenciais.</span>
                 </li>
               </ul>
             </div>
 
-            {/* Credit Card brand logos */}
+            {/* Methods accepted */}
             <div className="mt-8 pt-6 border-t border-emerald-800/60 flex flex-col gap-2.5">
-              <span className="font-sans text-[10px] font-bold text-emerald-300 uppercase tracking-wider font-semibold">Bandeiras aceitas no local:</span>
+              <span className="font-sans text-[10px] font-bold text-emerald-300 uppercase tracking-wider font-semibold">Formatos aceitos para acerto:</span>
               <div className="flex flex-wrap gap-2 text-[10px] font-mono uppercase bg-emerald-900/60 p-2.5 rounded-xl border border-emerald-800 text-emerald-100 justify-around">
-                <span className="font-bold text-xs tracking-tight text-white">VISA</span>
-                <span className="font-bold text-xs tracking-tight text-white">MASTER</span>
-                <span className="font-bold text-xs tracking-tight text-white">ELO</span>
-                <span className="font-bold text-xs tracking-tight text-white">AMEX</span>
-                <span className="font-bold text-xs tracking-tight text-white">HIPER</span>
+                <span className="font-bold text-xs tracking-tight text-white">PIX</span>
+                <span className="font-bold text-xs tracking-tight text-white">DINHEIRO</span>
+                <span className="font-bold text-xs tracking-tight text-white">BOLETO PJ</span>
+                <span className="font-bold text-xs tracking-tight text-white">TRANSFERÊNCIA</span>
               </div>
             </div>
             
@@ -416,7 +414,7 @@ export function PaymentPage() {
                     <Shield className="h-5 w-5" />
                   </div>
                   <div>
-                    <h3 className="font-display font-bold text-base text-slate-900">Segurança & Transparência</h3>
+                    <h3 className="font-display font-bold text-base text-slate-900">Segurança &amp; Transparência</h3>
                     <p className="font-sans text-[10px] text-slate-450 uppercase tracking-widest mt-0.5 font-semibold">Sua transação 100% protegida e sem taxas ocultas</p>
                   </div>
                 </div>
@@ -442,8 +440,8 @@ export function PaymentPage() {
                 <div className="flex gap-3">
                   <div className="text-emerald-600 bg-emerald-50 h-7 w-7 rounded-lg flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">✓</div>
                   <div>
-                    <h4 className="font-display font-bold text-sm text-slate-800">Segurança de Dados Criptografados</h4>
-                    <p className="font-sans text-xs text-slate-600 mt-1">Os links de pagamento são gerados pelas APIs Oficiais das operadoras Stone e IPag, garantindo total conformidade de dados.</p>
+                    <h4 className="font-display font-bold text-sm text-slate-800">Canais de Atendimento Oficial</h4>
+                    <p className="font-sans text-xs text-slate-600 mt-1">Nossos dados de cobrança PJ e chaves PIX são fornecidos exclusivamente pelos nossos canais oficiais de atendimento.</p>
                   </div>
                 </div>
               </div>
@@ -455,7 +453,7 @@ export function PaymentPage() {
                 Precisa de um orçamento exato e sob medida para sua mudança residencial ou frete rápido na nossa região? Toque abaixo:
               </p>
               <button
-                onClick={() => handleSitelinkWhatsapp('Orçamento Direto', 'Olá Lima Transportes! Gostaria de falar com vocês e obter um orçamento de mudança residencial sob medida com parcelamento de até 6x!')}
+                onClick={() => handleSitelinkWhatsapp('Orçamento Direto', 'Olá Lima Transportes! Gostaria de falar com vocês e obter um orçamento de mudança residencial ou frete sob medida!')}
                 className="w-full bg-emerald-600 hover:bg-emerald-500 active:bg-emerald-700 text-white text-xs font-bold font-sans py-3 px-5 rounded-xl shadow-md transition-all cursor-pointer flex items-center justify-center gap-2"
               >
                 <MessageSquare className="h-4.5 w-4.5 animate-pulse" />
@@ -499,9 +497,7 @@ export function ContactPage() {
 - *Telefone:* ${formData.phone}
 - *Retirar em:* ${formData.originCity}
 - *Entregar em:* ${formData.destCity}
-- *Móveis/Detalhes:* ${formData.details || 'A combinar'}
-
-Gostaria de agendar o frete e pagar parcelado!`;
+- *Móveis/Detalhes:* ${formData.details || 'A combinar'}`;
 
     handleSitelinkWhatsapp('Orçamento Rápido', message);
   };
@@ -516,8 +512,8 @@ Gostaria de agendar o frete e pagar parcelado!`;
       a: 'Sim! Oferecemos opções completas. O cliente pode contratar apenas o motorista caso ajude na carga / tenha ajudantes próprios (opção econômica) ou contratar motorista + 1 ajudante extra, ou motorista + 2 ajudantes robustos para carregar móveis pesados por andares de escadas sem dor de cabeça.'
     },
     {
-      q: 'Como funciona o parcelamento de mudanças em até 6x?',
-      a: 'O parcelamento pode ser feito na maquininha física que o motorista leva até você na entrega dos móveis, ou de forma antecipada por link seguro gerado pelo WhatsApp. Você pode dividir em até 6x sem juro de qualquer bandeira de crédito emitida nacionalmente.'
+      q: 'Quais são as formas de pagamento aceitas?',
+      a: 'Nós aceitamos pagamentos via PIX, transferência bancária ou dinheiro direto no local ao término do serviço de mudança ou frete. Para empresas (PJ), também oferecemos a opção de faturamento via boleto bancário sob consulta prévia.'
     },
     {
       q: 'Quais tipos de móveis exigem cuidados ou desmontagem?',
@@ -585,10 +581,10 @@ Gostaria de agendar o frete e pagar parcelado!`;
                 </a>
               </div>
 
-              {/* Installment Badge visual inside contacts */}
+              {/* Payment Info Badge visual inside contacts */}
               <div className="mt-5 bg-emerald-950 border border-emerald-900 rounded-xl p-3 text-xs text-emerald-300 font-sans leading-relaxed flex items-center gap-2.5">
-                <span className="text-xl">💳</span>
-                <span>Aceitamos cartões de crédito em até 6x sem juros! Peça sua simulação no WhatsApp.</span>
+                <span className="text-xl">💵</span>
+                <span>Descontos especiais para pagamento via PIX ou dinheiro! Solicite seu orçamento no WhatsApp.</span>
               </div>
             </div>
 
